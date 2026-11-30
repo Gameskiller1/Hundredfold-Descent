@@ -1,0 +1,46 @@
+[00:03.672 f0] [Info] [System] logger started. scene 'Meatrooms', Unity 6000.0.71f1, editor
+[00:03.675 f0] [Info] [Console] Debug console ready. Open: F1 or `   |   type 'help'   |   Tab = autocomplete, Up/Down = history, PgUp/PgDn = scroll
+[00:03.720 f1] [Info] [Player] Player tracked at (6.23, 1.57)  HP 100  Light 100
+[00:03.720 f1] [Info] [Spell] Spell slot 1: Lightning Strike
+[00:03.720 f1] [Info] [Spell] Spell slot 2: Explosion
+[00:03.725 f1] [Info] [Enemy] Abomination#1 tracked at (-3.53, -0.16)  HP 100/100  brain PatrolChaseBrain  motor WalkMotor  attacks [Attacks:MeleeEnemyAttack]
+[00:04.577 f2] [Trace] [Anim] Abomination#1 animation - -> Idle
+[00:04.589 f3] [Trace] [Anim] Abomination#1 animation Idle -> Walk
+[00:05.166 f166] [Trace] [Console] console opened (player input locked)
+[00:05.166 f166] [Trace] [Player] locks changed: movement 0->1, actions 0->1, gravity 0->0
+[00:06.540 f500] [Trace] [Anim] Abomination#1 animation Walk -> Idle
+[00:07.538 f796] [Trace] [Enemy] Abomination#1 turned left
+[00:07.542 f797] [Trace] [Anim] Abomination#1 animation Idle -> Walk
+[00:07.723 f850] [Trace] [Anim] Abomination#1 animation Walk -> Idle
+[00:07.924 f914] [Trace] [Anim] Player animation: Idle finished (3.39s)
+[00:07.924 f914] [Trace] [Anim] Player animation: Idle2 started
+[00:07.974 f929] [Trace] [Anim] Player animation: Idle2 finished (0.05s)
+[00:07.974 f929] [Trace] [Anim] Player animation: Idle started
+[00:08.603 f1104] [Trace] [Input] Player action: Move started ((0.00, -1.00))
+[00:08.683 f1124] [Trace] [Player] facing left
+[00:08.764 f1144] [Trace] [Input] Player action: Move stopped
+[00:09.028 f1212] [Trace] [Input] Player action: Interact released
+[00:12.666 f2210] [Trace] [Anim] Player animation: Idle finished (4.69s)
+[00:12.666 f2210] [Trace] [Anim] Player animation: Idle2 started
+[00:12.716 f2224] [Trace] [Anim] Player animation: Idle2 finished (0.05s)
+[00:12.716 f2224] [Trace] [Anim] Player animation: Idle started
+[00:13.645 f2467] [Info] [Input] Player action: Jump pressed (/Keyboard/space)
+[00:13.645 f2467] [Info] [Ability] Player script: JumpAbility BLOCKED - player can't act (actions locked)
+[00:13.825 f2515] [Trace] [Input] Player action: Jump released
+[00:15.050 f2840] [Info] [Input] Player action: Sprint pressed (/Keyboard/leftShift)
+[00:15.050 f2840] [Trace] [Input] Player action: Debug Multiplier started (1)
+[00:15.156 f2867] [Trace] [Input] Player action: Move started ((1.00, 0.00))
+[00:15.156 f2867] [Trace] [Player] facing right
+[00:15.217 f2882] [Trace] [Input] Player action: Sprint released
+[00:15.217 f2882] [Trace] [Input] Player action: Debug Multiplier stopped
+[00:15.242 f2887] [Trace] [Input] Player action: Move stopped
+[00:15.836 f3015] [Trace] [Input] Player action: Interact released
+[00:16.138 f3087] [Info] [Input] Player action: Sprint pressed (/Keyboard/leftShift)
+[00:16.138 f3087] [Trace] [Input] Player action: Debug Multiplier started (1)
+[00:16.226 f3108] [Trace] [Input] Player action: Sprint released
+[00:16.226 f3108] [Trace] [Input] Player action: Debug Multiplier stopped
+[00:16.270 f3118] [Trace] [Anim] Player animation: Idle finished (3.55s)
+[00:16.270 f3118] [Trace] [Anim] Player animation: Idle2 started
+[00:16.321 f3131] [Trace] [Anim] Player animation: Idle2 finished (0.05s)
+[00:16.321 f3131] [Trace] [Anim] Player animation: Idle started
+[00:16.723 f3226] [Command] [Console] > savelog DebugLog

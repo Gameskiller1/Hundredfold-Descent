@@ -1695,7 +1695,7 @@ RectTransform:
   m_Father: {fileID: 986303623}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1751,7 +1751,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1204997338897725124, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.475
       objectReference: {fileID: 0}
     - target: {fileID: 1204997338897725124, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1793,6 +1793,38 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: jumpHeight
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: maxHoldTime
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: holdRiseSpeed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: maxJumpHeight
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: doubleJumpMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: enableHoldBoost
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: doubleJumpHeight
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1789407470042255084, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: doubleJumpCooldown
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2497253137760797728, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
       propertyPath: m_SortingLayer
       value: 0
@@ -1809,9 +1841,37 @@ PrefabInstance:
       propertyPath: m_LightOrder
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2779944851353143687, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2795016673415802143, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: frontSize.y
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2795016673415802143, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: frontOffset.y
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4027864826075593625, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.175
+      objectReference: {fileID: 0}
     - target: {fileID: 6690238904225644924, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
       propertyPath: m_LightOrder
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6690238904225644924, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6690238904225644924, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8464686644638957600, guid: 689de96ba5ab9d141826da3ec8a0dc3b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.175
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10649,7 +10709,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1149822329
 MonoBehaviour:
   m_ObjectHideFlags: 0

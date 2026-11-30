@@ -1497,7 +1497,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &650260358
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -15902,6 +15902,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Main Camera
       objectReference: {fileID: 0}
+    - target: {fileID: 7702474341276792051, guid: 5fbcc3355e2a5f240866d83bebe74997, type: 3}
+      propertyPath: orthographic size
+      value: 4.21875
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15917,15 +15921,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 840884148080267963, guid: 9501cec3c8bbd8b4baa464ecd3ae7af7, type: 3}
       propertyPath: m_Color.b
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 840884148080267963, guid: 9501cec3c8bbd8b4baa464ecd3ae7af7, type: 3}
       propertyPath: m_Color.g
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 840884148080267963, guid: 9501cec3c8bbd8b4baa464ecd3ae7af7, type: 3}
       propertyPath: m_Color.r
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1090312805791818624, guid: 9501cec3c8bbd8b4baa464ecd3ae7af7, type: 3}
       propertyPath: m_Name
