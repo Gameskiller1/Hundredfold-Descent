@@ -1,0 +1,4 @@
+Drop a folder (castle/forest/transition/ui) into Assets/Environment/NewSheets/
+Per-texture import (single sprites): TextureType Sprite 2D+UI, SpriteMode Single, PPU 32, Mesh FullRect, Filter Point, Compression None, Mips OFF.
+Pivots: ground tiles Center, props Bottom-Center (set in Inspector per sprite, 10 sec each), chains/vines Top-Center.
+Snap: Grid 1,1,0 / Move snap 0.5 props, 1.0 ground. Colliders only on invisible ground boxes.

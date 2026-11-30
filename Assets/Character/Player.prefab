@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 1270080255880457333}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.175, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -73,7 +73,7 @@ MonoBehaviour:
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0
-  m_PointLightOuterRadius: 1
+  m_PointLightOuterRadius: 0.7
   m_ShapeLightParametricSides: 5
   m_ShapeLightParametricAngleOffset: 0
   m_ShapeLightParametricRadius: 1
@@ -499,7 +499,7 @@ MonoBehaviour:
   lockMovement: 1
   useFrontBox: 1
   frontSize: {x: 1.4, y: 1.2}
-  frontOffset: {x: 0.9, y: 0.6}
+  frontOffset: {x: 0.9, y: 0.2}
   frontDamageMultiplier: 1
   frontKnockbackX: 5
   frontKnockbackY: 2
@@ -529,6 +529,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   offset: {x: 0, y: 0}
+  dropDistance: 0.6
 --- !u!114 &1789407470042255084
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -543,13 +544,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inputAction: {fileID: -2099379676528639254, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   cooldown: 0
-  jumpHeight: 1.5
-  holdThreshold: 0.3
-  boostRampTime: 0.25
-  maxHeightMultiplier: 1.2
+  minJumpHeight: 1.5
+  maxJumpHeight: 2.5
+  enableHoldJump: 1
+  limitHoldTime: 1
+  maxHoldTime: 0.2
+  holdRiseSpeed: 0
+  coyoteTime: 0.1
   enableDoubleJump: 1
-  doubleJumpWindow: 0.3
-  doubleJumpHeight: 3
+  doubleJumpHeight: 2.5
+  maxAirJumps: 1
+  doubleJumpCooldown: 0
 --- !u!114 &698452476390757902
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -593,7 +598,7 @@ Transform:
   m_GameObject: {fileID: 8487684287047606970}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.175, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -640,7 +645,7 @@ MonoBehaviour:
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0
-  m_PointLightOuterRadius: 8
+  m_PointLightOuterRadius: 7
   m_ShapeLightParametricSides: 5
   m_ShapeLightParametricAngleOffset: 0
   m_ShapeLightParametricRadius: 1
