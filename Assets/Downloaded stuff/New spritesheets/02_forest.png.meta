@@ -93,7 +93,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 32
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -155,15 +155,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_forest_0
+      name: dirt_type_a
       rect:
         serializedVersion: 2
-        x: 0
-        y: 803
-        width: 1011
-        height: 220
+        x: 21
+        y: 838
+        width: 113
+        height: 133
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -177,59 +177,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_1
+      name: wood_type_a
       rect:
         serializedVersion: 2
-        x: 634
-        y: 1006
-        width: 7
-        height: 10
+        x: 22
+        y: 656
+        width: 117
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 530f95c3739a2faf0800000000000000
-      internalID: -364042565162766283
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_forest_2
-      rect:
-        serializedVersion: 2
-        x: 661
-        y: 1015
-        width: 16
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 71d4b7b21e46a2000800000000000000
-      internalID: 11932867281767703
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_forest_3
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 461
-        width: 614
-        height: 360
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -243,15 +199,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_4
+      name: wood_type_b
       rect:
         serializedVersion: 2
-        x: 732
-        y: 791
-        width: 17
-        height: 15
+        x: 151
+        y: 655
+        width: 127
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,15 +221,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_5
+      name: wood_type_f
       rect:
         serializedVersion: 2
-        x: 758
-        y: 647
-        width: 251
-        height: 170
+        x: 770
+        y: 655
+        width: 104
+        height: 155
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -287,15 +243,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_6
+      name: wood_type_e
       rect:
         serializedVersion: 2
-        x: 614
-        y: 649
-        width: 147
-        height: 138
+        x: 628
+        y: 655
+        width: 122
+        height: 129
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -309,15 +265,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_7
+      name: vines_type_a
       rect:
         serializedVersion: 2
-        x: 12
-        y: 476
-        width: 123
-        height: 170
+        x: 20
+        y: 479
+        width: 112
+        height: 151
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -331,15 +287,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_8
+      name: decor_type_a
       rect:
         serializedVersion: 2
-        x: 410
-        y: 467
-        width: 603
-        height: 158
+        x: 420
+        y: 488
+        width: 96
+        height: 117
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -353,15 +309,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_9
+      name: decor_type_c
       rect:
         serializedVersion: 2
-        x: 632
-        y: 615
-        width: 7
-        height: 13
+        x: 640
+        y: 487
+        width: 187
+        height: 100
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -375,15 +331,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_10
+      name: decor_type_b
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1011
-        height: 469
+        x: 524
+        y: 487
+        width: 112
+        height: 116
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -397,15 +353,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_11
+      name: decor_type_g
       rect:
         serializedVersion: 2
-        x: 544
-        y: 167
-        width: 480
-        height: 155
+        x: 22
+        y: 181
+        width: 111
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -419,15 +375,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_12
+      name: decor_type_m
       rect:
         serializedVersion: 2
-        x: 154
-        y: 22
-        width: 343
-        height: 140
+        x: 22
+        y: 38
+        width: 102
+        height: 127
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -441,15 +397,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_13
+      name: decor_type_n
       rect:
         serializedVersion: 2
-        x: 508
-        y: 0
-        width: 516
-        height: 161
+        x: 163
+        y: 39
+        width: 118
+        height: 118
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -463,15 +419,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_forest_14
+      name: decor_type_o
       rect:
         serializedVersion: 2
-        x: 732
-        y: 15
-        width: 14
-        height: 11
+        x: 288
+        y: 39
+        width: 135
+        height: 105
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -484,11 +440,737 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: dirt_type_b
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 839
+        width: 128
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ef9017d1e73d24fabab06213449111
+      internalID: 220609279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_type_c
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 840
+        width: 124
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07b45b5c3c85a2448b851c7366ae7c6c
+      internalID: 1719521989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_type_d
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 838
+        width: 127
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36a0594d4c3d14f4c8b34c3495fd4dbc
+      internalID: -803924298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_type_e
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 836
+        width: 124
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 019ad50fc62a1ed438e6a242b4c35de3
+      internalID: -1923235064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_type_f
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 838
+        width: 128
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78d5f9a144b43144bade86e83774356a
+      internalID: -1025005013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_type_g
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 838
+        width: 109
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac6b5962fe7d22438820576dfa7d237
+      internalID: 1235349937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wood_type_c
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 674
+        width: 217
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0bde6133ce30464db3ae110462ace39
+      internalID: -72492151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wood_type_d
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 655
+        width: 100
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 058d85b577be0da40bd909892c21d903
+      internalID: -1408997683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wood_type_g
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 655
+        width: 118
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e8e2104df4505740aad55e635277f0a
+      internalID: 415749846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vines_type_b
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 480
+        width: 96
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6377649b51023ac4f94bdfa37d6a3f09
+      internalID: -2061530841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vines_type_c
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 464
+        width: 105
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 258e9cceedb771645addb2d9e1a0331a
+      internalID: -613531565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_d
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 510
+        width: 69
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e4f71416a19cda458883fe081e74432
+      internalID: 1655904919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 488
+        width: 89
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f05ff89652fa9074bba230aa9a92fbe3
+      internalID: 72308664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_b
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 332
+        width: 113
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf7489f4cf0e1f48bb5d5e3c5d341fa
+      internalID: -127949007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_c
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 332
+        width: 130
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10274194dc311ce408c9be78aa42a4a3
+      internalID: 1018093674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_d
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 336
+        width: 125
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c29e35bafcdd44899c3fb6a7ad68b7
+      internalID: -891070335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_f
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 336
+        width: 91
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8024fedf725d7054f9cfa89f2bc815fe
+      internalID: -659801890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_g
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 336
+        width: 113
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd82cca82b401b4aab05477f4182236
+      internalID: -1874390872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_h
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 337
+        width: 103
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 777711ab14514e64d85af2056f35485a
+      internalID: 205887733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_i
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 337
+        width: 102
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443be1479ba15f149812d7d27bd81306
+      internalID: -653990057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_f
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 336
+        width: 120
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0bb5f366505904419743be0a14adec5
+      internalID: 1670950957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_h
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 175
+        width: 123
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae712dc1ea1c204d87ae952c490fe34
+      internalID: 315940026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_i
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 184
+        width: 102
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11ac9368495219f44bf695d976df78b4
+      internalID: -1761319446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_j
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 181
+        width: 106
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b61167ab193223545a4eaaffd1e550aa
+      internalID: -1764922246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_k
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 181
+        width: 96
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f486973e1d3ed2d4a9b109c607852a4b
+      internalID: -1316715648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_l
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 181
+        width: 96
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1efbe0fe684177d4a8870d50bf3647bc
+      internalID: 1235323738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_j
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 181
+        width: 121
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9e682af895b3d4392f0ce3c2bf1abe
+      internalID: -1620674896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_k
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 181
+        width: 104
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac1e9ddbd50ac14091497c81d09be14
+      internalID: 1335834290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_p
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 40
+        width: 48
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9afb261c926fa194db5b651162a2e492
+      internalID: -1758115493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_q
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 40
+        width: 124
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8a44786247ddf849bc0150307b30902
+      internalID: -44299645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_r
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 41
+        width: 125
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f528e77cb95f8047a51583564781ced
+      internalID: 2073431856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decor_type_s
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 39
+        width: 118
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e3764d3f8df92b409c534912e554c46
+      internalID: 1514287605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stonedecor_type_l
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 38
+        width: 120
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dafcd30afef8cc44941cc6315730033
+      internalID: -941921656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: faba91547e146bd41b86f86628302e73
     internalID: 0
     vertices: []
     indices: 
@@ -498,21 +1180,53 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      02_forest_0: -5294599176703975382
-      02_forest_1: -364042565162766283
-      02_forest_10: -2206307539046373122
-      02_forest_11: 5982104111040775446
-      02_forest_12: -7971503372372494521
-      02_forest_13: -2885560934180370746
-      02_forest_14: 1341278528171333185
-      02_forest_2: 11932867281767703
-      02_forest_3: 6779954528248023222
-      02_forest_4: 3128769035029579284
-      02_forest_5: -4486869667262114014
-      02_forest_6: -1197810420825812669
-      02_forest_7: -1795183838511016028
-      02_forest_8: 2127784393749573962
-      02_forest_9: -4677893130686444964
+      02_forest_48: -725288770
+      decor_type_: 72308664
+      decor_type_a: 2127784393749573962
+      decor_type_b: -2206307539046373122
+      decor_type_c: -4677893130686444964
+      decor_type_d: 1655904919
+      decor_type_f: 1670950957
+      decor_type_g: 5982104111040775446
+      decor_type_h: 315940026
+      decor_type_i: -1761319446
+      decor_type_j: -1764922246
+      decor_type_k: -1316715648
+      decor_type_l: 1235323738
+      decor_type_m: -7971503372372494521
+      decor_type_n: -2885560934180370746
+      decor_type_o: 1341278528171333185
+      decor_type_p: -1758115493
+      decor_type_q: -44299645
+      decor_type_r: 2073431856
+      decor_type_s: 1514287605
+      dirt_type_a: -5294599176703975382
+      dirt_type_b: 220609279
+      dirt_type_c: 1719521989
+      dirt_type_d: -803924298
+      dirt_type_e: -1923235064
+      dirt_type_f: -1025005013
+      dirt_type_g: 1235349937
+      stonedecor_type_b: -127949007
+      stonedecor_type_c: 1018093674
+      stonedecor_type_d: -891070335
+      stonedecor_type_f: -659801890
+      stonedecor_type_g: -1874390872
+      stonedecor_type_h: 205887733
+      stonedecor_type_i: -653990057
+      stonedecor_type_j: -1620674896
+      stonedecor_type_k: 1335834290
+      stonedecor_type_l: -941921656
+      vines_type_a: -1795183838511016028
+      vines_type_b: -2061530841
+      vines_type_c: -613531565
+      wood_type_a: 6779954528248023222
+      wood_type_b: 3128769035029579284
+      wood_type_c: -72492151
+      wood_type_d: -1408997683
+      wood_type_e: -1197810420825812669
+      wood_type_f: -4486869667262114014
+      wood_type_g: 415749846
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
