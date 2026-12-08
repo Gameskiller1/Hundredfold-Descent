@@ -51,5 +51,8 @@ TagManager:
   - name: Glow
     uniqueID: 4238717015
     locked: 0
+  - name: Enemies
+    uniqueID: 1261754491
+    locked: 0
   m_RenderingLayers:
   - Default
